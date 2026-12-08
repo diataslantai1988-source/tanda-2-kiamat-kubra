@@ -1,0 +1,1982 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MPI PAI Kelas IX — Tanda-Tanda Kiamat Kubra (PID 16:9)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#071120',
+              900: '#0c1d36',
+              800: '#132d52',
+              700: '#1d4070',
+            },
+            cream: {
+              50: '#fcfaf5',
+              100: '#f5efe2',
+              200: '#eadfc9',
+            },
+            gold: {
+              300: '#f2d479',
+              400: '#dfb343',
+              500: '#c59224',
+              600: '#9e7016',
+            }
+          },
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            display: ['Cinzel', 'serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --navy-deep: #071120;
+      --navy-main: #0c1d36;
+      --cream-warm: #f5efe2;
+      --gold-accent: #dfb343;
+    }
+
+    body {
+      background-color: var(--navy-deep);
+      color: var(--cream-warm);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-image:
+        radial-gradient(circle at 15% 15%, rgba(223, 179, 67, 0.12) 0%, transparent 45%),
+        radial-gradient(circle at 85% 85%, rgba(29, 64, 112, 0.35) 0%, transparent 50%),
+        linear-gradient(180deg, #071120 0%, #0b192e 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .pid-frame {
+      width: 100%;
+      max-width: 1536px;
+      margin: 0 auto;
+    }
+
+    .gold-border {
+      border: 1.5px solid rgba(223, 179, 67, 0.45);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    .gold-text-grad {
+      background: linear-gradient(135deg, #fff1bd 0%, #dfb343 52%, #b8841c 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .gold-btn {
+      background: linear-gradient(135deg, #f0cc69 0%, #dfb343 55%, #be8a20 100%);
+      color: #071120;
+      transition: transform 0.15s ease, filter 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .gold-btn:hover {
+      filter: brightness(1.06);
+      box-shadow: 0 8px 20px rgba(223, 179, 67, 0.35);
+    }
+
+    .gold-btn:active {
+      transform: scale(0.97);
+    }
+
+    .touch-btn {
+      min-height: 54px;
+      touch-action: manipulation;
+    }
+
+    .panel-anim {
+      animation: fadeSlideIn 0.28s ease-out;
+    }
+
+    @keyframes fadeSlideIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #111827 !important;
+      }
+      .print-sheet {
+        background: #ffffff !important;
+        color: #111827 !important;
+        border: 2px solid #9e7016 !important;
+        box-shadow: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="flex flex-col min-h-screen">
+
+  <!-- TOP PID HEADER & NAVIGATION -->
+  <header id="app-header" class="sticky top-0 z-40 bg-navy-950/95 backdrop-blur-md border-b border-gold-400/40 no-print">
+    <div class="pid-frame px-4 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      <!-- Brand / PID Title -->
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-xl gold-btn flex items-center justify-center font-display font-extrabold text-xl shadow-md">
+          <i class="fa-solid fa-moon"></i>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="text-[11px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-gold-400/15 text-gold-300 border border-gold-400/30">
+              PID 16:9 • PAI KELAS IX
+            </span>
+            <span class="hidden sm:inline text-xs text-cream-200/75">Semester 1 • SMPN 1 Kelapa Barat</span>
+          </div>
+          <h1 class="font-display font-extrabold text-base sm:text-xl gold-text-grad tracking-wide">
+            TANDA-TANDA KIAMAT KUBRA
+          </h1>
+        </div>
+      </div>
+
+      <!-- Student Session Status & Speech Toggle -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <button
+          id="btn-speech-toggle"
+          type="button"
+          onclick="toggleSpeech()"
+          class="touch-btn px-3 py-1.5 rounded-xl bg-navy-800 hover:bg-navy-700 border border-gold-400/35 text-xs font-bold text-gold-300 flex items-center gap-2"
+          title="Aktifkan/Nonaktifkan Suara Bacaan"
+        >
+          <i id="speech-icon" class="fa-solid fa-volume-high"></i>
+          <span id="speech-label" class="hidden md:inline">Suara: ON</span>
+        </button>
+
+        <div id="student-session-pill" class="hidden items-center gap-2.5 bg-navy-800/90 border border-gold-400/40 px-3.5 py-1.5 rounded-xl text-xs">
+          <i class="fa-solid fa-user-graduate text-gold-400 text-sm"></i>
+          <div>
+            <span id="header-student-name" class="font-extrabold text-cream-50"></span>
+            <span class="text-gold-400 mx-1">•</span>
+            <span id="header-student-meta" class="text-gold-300 font-semibold"></span>
+          </div>
+        </div>
+
+        <button
+          id="btn-switch-student"
+          type="button"
+          onclick="goToLogin()"
+          class="hidden touch-btn px-3 py-1.5 rounded-xl bg-navy-800 hover:bg-red-900/60 border border-cream-200/20 hover:border-red-400/50 text-xs font-bold text-cream-100 flex items-center gap-1.5"
+        >
+          <i class="fa-solid fa-right-left"></i>
+          <span>Ganti Siswa</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Main 5-Tab Navigation Bar -->
+    <nav id="main-nav" class="hidden bg-navy-900/95 border-t border-gold-400/25">
+      <div class="pid-frame px-3 py-2 flex items-center justify-start lg:justify-center gap-2 overflow-x-auto">
+        <button data-tab="identitas" onclick="switchTab('identitas')" class="nav-pill touch-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold flex items-center gap-2 whitespace-nowrap border border-transparent">
+          <i class="fa-solid fa-address-card"></i>
+          <span>Identitas</span>
+        </button>
+        <button data-tab="materi" onclick="switchTab('materi')" class="nav-pill touch-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold flex items-center gap-2 whitespace-nowrap border border-transparent">
+          <i class="fa-solid fa-book-open"></i>
+          <span>Materi (10 Tanda & Hikmah)</span>
+        </button>
+        <button data-tab="game" onclick="switchTab('game')" class="nav-pill touch-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold flex items-center gap-2 whitespace-nowrap border border-transparent">
+          <i class="fa-solid fa-gamepad"></i>
+          <span>Game Edukasi (1P / 2P PID)</span>
+        </button>
+        <button data-tab="latihan" onclick="switchTab('latihan')" class="nav-pill touch-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold flex items-center gap-2 whitespace-nowrap border border-transparent">
+          <i class="fa-solid fa-list-check"></i>
+          <span>Soal Latihan (10 PG + 5 Isian)</span>
+        </button>
+        <button data-tab="refleksi" onclick="switchTab('refleksi')" class="nav-pill touch-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold flex items-center gap-2 whitespace-nowrap border border-transparent">
+          <i class="fa-solid fa-heart-circle-check"></i>
+          <span>Refleksi Diri</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- MAIN WORKSPACE -->
+  <main class="pid-frame flex-1 px-3 sm:px-6 py-5 w-full">
+
+    <!-- ==================== 1. HALAMAN LOGIN ==================== -->
+    <section id="view-login" class="panel-anim min-h-[72vh] flex items-center justify-center py-4">
+      <div class="w-full max-w-4xl grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+        <!-- Left Info Banner -->
+        <div class="lg:col-span-6 bg-navy-900/90 gold-border rounded-3xl p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-400/15 border border-gold-400/40 text-gold-300 text-xs font-extrabold uppercase tracking-wider mb-4">
+              <i class="fa-solid fa-star-and-crescent"></i>
+              <span>Media Pembelajaran Interaktif</span>
+            </div>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl gold-text-grad leading-snug mb-3">
+              Tanda-Tanda Kiamat Kubra
+            </h2>
+            <p class="text-sm text-cream-100/90 leading-relaxed mb-4">
+              10 Peristiwa Besar Menjelang Hari Akhir berdasarkan <strong class="text-gold-300">Hadits Riwayat Muslim</strong> (dari Hudzaifah bin Usaid Al-Ghifari RA), lengkap dengan hikmah, game 1P/2P layar PID, soal latihan, dan refleksi diri.
+            </p>
+          </div>
+
+          <div class="bg-navy-950/80 border border-gold-400/30 rounded-2xl p-4 space-y-2 text-xs">
+            <div class="flex items-center justify-between text-cream-200">
+              <span class="text-cream-200/70">Mata Pelajaran</span>
+              <span class="font-bold text-gold-300">PAI & Budi Pekerti • Kelas IX</span>
+            </div>
+            <div class="flex items-center justify-between text-cream-200">
+              <span class="text-cream-200/70">Guru Pengampu</span>
+              <span class="font-bold text-cream-50">Mujiburahman</span>
+            </div>
+            <div class="flex items-center justify-between text-cream-200">
+              <span class="text-cream-200/70">Sekolah</span>
+              <span class="font-bold text-cream-50">SMPN 1 Kelapa Barat</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Login Form -->
+        <div class="lg:col-span-6 bg-cream-50 text-navy-950 rounded-3xl p-6 sm:p-8 border-2 border-gold-400 shadow-2xl flex flex-col justify-center">
+          <div class="mb-6">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-gold-600">Masuk Kelas Digital</span>
+            <h3 class="text-2xl font-extrabold text-navy-950 mt-1">Login Peserta Didik</h3>
+            <p class="text-xs sm:text-sm text-navy-800/80 mt-1">
+              Isi Nama Siswa dan No. Absen untuk memulai pembelajaran interaktif.
+            </p>
+          </div>
+
+          <div id="login-error-msg" class="hidden mb-4 p-3 rounded-xl bg-red-100 border border-red-400 text-red-800 text-xs font-bold flex items-center gap-2">
+            <i class="fa-solid fa-circle-exclamation"></i>
+            <span id="login-error-text">Mohon lengkapi Nama Siswa dan No. Absen yang valid.</span>
+          </div>
+
+          <form id="form-login" onsubmit="handleLoginSubmit(event)" class="space-y-4">
+            <div>
+              <label for="input-nama" class="block text-xs font-extrabold uppercase tracking-wider text-navy-900 mb-1.5">
+                Nama Lengkap Siswa <span class="text-red-600">*</span>
+              </label>
+              <div class="relative">
+                <i class="fa-solid fa-user absolute left-4 top-1/2 -translate-y-1/2 text-navy-700/70"></i>
+                <input
+                  id="input-nama"
+                  type="text"
+                  placeholder="Contoh: Ahmad Fauzan"
+                  class="touch-btn w-full pl-11 pr-4 py-3 rounded-xl bg-white border-2 border-navy-800/20 focus:border-gold-500 focus:outline-none text-sm font-semibold text-navy-950"
+                />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="input-absen" class="block text-xs font-extrabold uppercase tracking-wider text-navy-900 mb-1.5">
+                  No. Absen <span class="text-red-600">*</span>
+                </label>
+                <div class="relative">
+                  <i class="fa-solid fa-hashtag absolute left-4 top-1/2 -translate-y-1/2 text-navy-700/70"></i>
+                  <input
+                    id="input-absen"
+                    type="number"
+                    min="1"
+                    max="60"
+                    placeholder="Contoh: 07"
+                    class="touch-btn w-full pl-11 pr-4 py-3 rounded-xl bg-white border-2 border-navy-800/20 focus:border-gold-500 focus:outline-none text-sm font-semibold text-navy-950"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label for="input-kelas" class="block text-xs font-extrabold uppercase tracking-wider text-navy-900 mb-1.5">
+                  Kelas (Opsional)
+                </label>
+                <div class="relative">
+                  <i class="fa-solid fa-school absolute left-4 top-1/2 -translate-y-1/2 text-navy-700/70"></i>
+                  <select
+                    id="input-kelas"
+                    class="touch-btn w-full pl-11 pr-4 py-3 rounded-xl bg-white border-2 border-navy-800/20 focus:border-gold-500 focus:outline-none text-sm font-bold text-navy-950"
+                  >
+                    <option value="Kelas IX">Kelas IX (Umum)</option>
+                    <option value="IX-A">Kelas IX-A</option>
+                    <option value="IX-B">Kelas IX-B</option>
+                    <option value="IX-C">Kelas IX-C</option>
+                    <option value="IX-D">Kelas IX-D</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <button
+              type="submit"
+              class="touch-btn gold-btn w-full py-3.5 px-6 rounded-2xl font-extrabold text-sm sm:text-base uppercase tracking-wider flex items-center justify-center gap-2.5 mt-2 cursor-pointer"
+            >
+              <span>Mulai Pembelajaran</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. HALAMAN IDENTITAS ==================== -->
+    <section id="view-identitas" class="hidden panel-anim space-y-5">
+      <div class="bg-navy-900/90 gold-border rounded-3xl p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-4 border-b border-gold-400/30 pb-5 mb-6">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-widest text-gold-300">Profil & Rujukan Kurikulum</span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl gold-text-grad mt-1">
+              Identitas Pembelajaran & Pengembang
+            </h2>
+          </div>
+          <button onclick="switchTab('materi')" class="touch-btn gold-btn px-5 py-2.5 rounded-xl font-extrabold text-xs sm:text-sm flex items-center gap-2 cursor-pointer">
+            <span>Lanjut ke Materi</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Developer & School Identity -->
+          <div class="lg:col-span-5 bg-navy-950/85 border border-gold-400/35 rounded-2xl p-6 space-y-4">
+            <div class="flex items-center gap-4">
+              <div class="w-16 h-16 rounded-2xl gold-btn flex items-center justify-center text-2xl font-extrabold shrink-0">
+                <i class="fa-solid fa-chalkboard-user"></i>
+              </div>
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-gold-300">Pengembang & Guru PAI</span>
+                <h3 class="text-xl font-extrabold text-cream-50">Mujiburahman</h3>
+                <p class="text-xs text-cream-200/80 font-semibold">Guru PAI • SMPN 1 Kelapa Barat (SMP Negeri 1 Kelp. Barat)</p>
+              </div>
+            </div>
+
+            <div class="border-t border-gold-400/20 pt-4 space-y-2.5 text-xs sm:text-sm">
+              <div class="flex justify-between gap-2">
+                <span class="text-cream-200/70">Mata Pelajaran</span>
+                <span class="font-bold text-gold-300 text-right">Pendidikan Agama Islam dan Budi Pekerti</span>
+              </div>
+              <div class="flex justify-between gap-2">
+                <span class="text-cream-200/70">Jenjang / Kelas</span>
+                <span class="font-bold text-cream-50 text-right">SMP / Kelas IX — Semester 1</span>
+              </div>
+              <div class="flex justify-between gap-2">
+                <span class="text-cream-200/70">Topik Materi</span>
+                <span class="font-bold text-cream-50 text-right">Tanda-Tanda Kiamat Kubra</span>
+              </div>
+              <div class="flex justify-between gap-2">
+                <span class="text-cream-200/70">Format Layar</span>
+                <span class="font-bold text-gold-300 text-right">PID / 16:9 Widescreen Touch</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hadith Reference & PID Usage -->
+          <div class="lg:col-span-7 space-y-5">
+            <div class="bg-cream-100 text-navy-950 rounded-2xl p-5 sm:p-6 border-2 border-gold-400">
+              <div class="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-gold-600 mb-2">
+                <i class="fa-solid fa-scroll"></i>
+                <span>Rujukan Utama Infografis & Materi</span>
+              </div>
+              <h4 class="font-extrabold text-base sm:text-lg text-navy-950 mb-2">
+                Hadits Riwayat Muslim dari Hudzaifah bin Usaid Al-Ghifari RA
+              </h4>
+              <p class="text-xs sm:text-sm text-navy-900/90 leading-relaxed">
+                Menguraikan 10 tanda besar menjelang Hari Kiamat (<em>Asyrathus Sa'ah al-Kubra</em>) yang menandai kehancuran total alam semesta beserta seluruh isinya dan berakhirnya kehidupan dunia fana, serta ditegaskan pula pada dalil Al-Qur'an seperti QS. Al-An'am ayat 158 terkait tertutupnya pintu taubat ketika matahari terbit dari barat.
+              </p>
+            </div>
+
+            <div class="bg-navy-950/85 border border-gold-400/35 rounded-2xl p-5 sm:p-6 space-y-3">
+              <h4 class="font-extrabold text-sm sm:text-base text-gold-300 flex items-center gap-2">
+                <i class="fa-solid fa-bullseye"></i>
+                <span>Tujuan Pembelajaran & Panduan Layar PID 16:9</span>
+              </h4>
+              <ul class="space-y-2 text-xs sm:text-sm text-cream-100/90 list-disc list-inside">
+                <li>Mengidentifikasi 10 tanda-tanda Kiamat Kubra dan karakteristik masing-masing peristiwa secara runtut dan akurat.</li>
+                <li>Menghubungkan tanda Kiamat Kubra dengan 3 hikmah utama: meningkatkan iman &amp; takwa, mawas diri &amp; istiqamah, serta keyakinan janji Allah.</li>
+                <li>Berlatih secara interaktif melalui Game Edukasi mode <strong>1 Player</strong> dan <strong>2 Player</strong> (split kiri-kanan layar PID 16:9), 15 soal latihan, dan refleksi diri.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. HALAMAN MATERI ==================== -->
+    <section id="view-materi" class="hidden panel-anim space-y-6">
+      <!-- Definition & Reference Banner -->
+      <div class="bg-navy-900/95 gold-border rounded-3xl p-5 sm:p-7">
+        <div class="flex flex-wrap items-start justify-between gap-4">
+          <div class="max-w-4xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-400/15 border border-gold-400/40 text-gold-300 text-xs font-extrabold uppercase tracking-wider mb-2">
+              <i class="fa-solid fa-layer-group"></i>
+              <span>10 Peristiwa Besar Menjelang Hari Akhir • HR. Muslim (Hudzaifah bin Usaid Al-Ghifari RA)</span>
+            </div>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl gold-text-grad">
+              Definisi Kiamat Kubra
+            </h2>
+            <p class="text-xs sm:text-sm md:text-base text-cream-100 mt-2 leading-relaxed bg-navy-950/75 border-l-4 border-gold-400 p-4 rounded-r-2xl">
+              <strong>Kiamat Kubra</strong> adalah kehancuran total alam semesta beserta seluruh isinya yang menandai berakhirnya kehidupan dunia fana dan dimulainya kehidupan akhirat.
+            </p>
+          </div>
+
+          <button
+            type="button"
+            onclick="speakIndonesian('Kiamat Kubra adalah kehancuran total alam semesta beserta seluruh isinya yang menandai berakhirnya kehidupan dunia fana. Berdasarkan Hadits Riwayat Muslim dari Hudzaifah bin Usaid Al-Ghifari radhiyallahu anhu, terdapat sepuluh tanda besar menjelang hari akhir.')"
+            class="touch-btn gold-btn px-4 py-2.5 rounded-xl font-extrabold text-xs flex items-center gap-2 cursor-pointer"
+          >
+            <i class="fa-solid fa-volume-high"></i>
+            <span>Bacakan Ringkasan</span>
+          </button>
+        </div>
+
+        <!-- Visual Flow Strip (01 to 10) -->
+        <div class="mt-6">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-gold-300">
+              <i class="fa-solid fa-diagram-project mr-1"></i> Alur &amp; Filter Kartu Tanda Kiamat Kubra
+            </span>
+            <div class="flex flex-wrap gap-2">
+              <button onclick="filterSigns('all')" id="filter-all" class="filter-chip px-3.5 py-1.5 rounded-xl text-xs font-extrabold bg-gold-400 text-navy-950 cursor-pointer">
+                Semua (10 Tanda)
+              </button>
+              <button onclick="filterSigns('fitnah')" id="filter-fitnah" class="filter-chip px-3.5 py-1.5 rounded-xl text-xs font-extrabold bg-navy-800 text-cream-200 border border-gold-400/30 cursor-pointer">
+                Fitnah &amp; Tokoh (01–03)
+              </button>
+              <button onclick="filterSigns('alam')" id="filter-alam" class="filter-chip px-3.5 py-1.5 rounded-xl text-xs font-extrabold bg-navy-800 text-cream-200 border border-gold-400/30 cursor-pointer">
+                Astronomi, Makhluk &amp; Bumi (04–10)
+              </button>
+            </div>
+          </div>
+
+          <!-- Interactive Timeline Quick Selector -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2" id="timeline-strip"></div>
+        </div>
+      </div>
+
+      <!-- 8 Annotated Cards (01..02, 03, 06, 04, 07-09, 05, 10) -->
+      <div id="signs-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5"></div>
+
+      <!-- 3 Hikmah & Pelajaran bagi Umat Muslim -->
+      <div class="bg-cream-50 text-navy-950 rounded-3xl p-6 sm:p-8 border-2 border-gold-400 shadow-xl">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-gold-400/40 pb-4 mb-6">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-widest text-gold-600">Pesan &amp; Pengamalan</span>
+            <h3 class="font-display font-extrabold text-xl sm:text-2xl text-navy-950">
+              3 Hikmah &amp; Pelajaran bagi Umat Muslim
+            </h3>
+          </div>
+          <span class="text-xs font-bold px-3 py-1 rounded-full bg-navy-900 text-gold-300">
+            Bekal Menuju Akhirat
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div class="bg-white rounded-2xl p-5 border-2 border-navy-800/15 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-navy-900 text-gold-300 font-extrabold flex items-center justify-center mb-3 text-base">
+                1
+              </div>
+              <h4 class="font-extrabold text-base text-navy-950 mb-2">Meningkatkan Iman &amp; Taqwa</h4>
+              <p class="text-xs sm:text-sm text-navy-800 leading-relaxed">
+                Mempersiapkan bekal amal saleh selagi pintu taubat masih terbuka sebelum datangnya peristiwa besar yang menutup kesempatan beramal dan bertaubat.
+              </p>
+            </div>
+            <button
+              type="button"
+              onclick="speakIndonesian('Hikmah pertama: Meningkatkan Iman dan Taqwa. Mempersiapkan bekal amal saleh selagi pintu taubat masih terbuka.')"
+              class="mt-4 text-left text-xs font-extrabold text-gold-600 hover:text-navy-950 flex items-center gap-1.5 cursor-pointer"
+            >
+              <i class="fa-solid fa-volume-high"></i> Dengarkan Hikmah 1
+            </button>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 border-2 border-navy-800/15 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-navy-900 text-gold-300 font-extrabold flex items-center justify-center mb-3 text-base">
+                2
+              </div>
+              <h4 class="font-extrabold text-base text-navy-950 mb-2">Mawas Diri &amp; Istiqamah</h4>
+              <p class="text-xs sm:text-sm text-navy-800 leading-relaxed">
+                Menjaga diri dari fitnah akhir zaman dengan ilmu agama, zikir, dan tadabbur Al-Qur'an agar tetap kokoh dan tidak mudah terpengaruh kesesatan.
+              </p>
+            </div>
+            <button
+              type="button"
+              onclick="speakIndonesian('Hikmah kedua: Mawas Diri dan Istiqamah. Menjaga diri dari fitnah akhir zaman dengan ilmu agama, zikir, dan tadabbur Al-Quran.')"
+              class="mt-4 text-left text-xs font-extrabold text-gold-600 hover:text-navy-950 flex items-center gap-1.5 cursor-pointer"
+            >
+              <i class="fa-solid fa-volume-high"></i> Dengarkan Hikmah 2
+            </button>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 border-2 border-navy-800/15 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-navy-900 text-gold-300 font-extrabold flex items-center justify-center mb-3 text-base">
+                3
+              </div>
+              <h4 class="font-extrabold text-base text-navy-950 mb-2">Keyakinan Janji Allah</h4>
+              <p class="text-xs sm:text-sm text-navy-800 leading-relaxed">
+                Kiamat pasti tiba; dunia hanya sementara, sedangkan akhirat adalah kekal sehingga mendorong sikap tawadhu, adil, dan bertanggung jawab.
+              </p>
+            </div>
+            <button
+              type="button"
+              onclick="speakIndonesian('Hikmah ketiga: Keyakinan Janji Allah. Kiamat pasti tiba, dunia hanya sementara, akhirat adalah kekal.')"
+              class="mt-4 text-left text-xs font-extrabold text-gold-600 hover:text-navy-950 flex items-center gap-1.5 cursor-pointer"
+            >
+              <i class="fa-solid fa-volume-high"></i> Dengarkan Hikmah 3
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. HALAMAN GAME EDUKASI (1P & 2P PID 16:9) ==================== -->
+    <section id="view-game" class="hidden panel-anim space-y-5">
+      <div class="bg-navy-900/95 gold-border rounded-3xl p-5 sm:p-6">
+        <!-- Top Game Controls: Player Mode (1P / 2P) & Mini-Game Selector -->
+        <div class="flex flex-wrap items-center justify-between gap-4 border-b border-gold-400/30 pb-4">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-widest text-gold-300">Layar Sentuh PID 16:9</span>
+            <h2 class="font-display font-extrabold text-xl sm:text-2xl gold-text-grad">
+              Game Edukasi Kiamat Kubra
+            </h2>
+          </div>
+
+          <!-- 1P vs 2P Toggle -->
+          <div class="flex items-center bg-navy-950 p-1 rounded-2xl border border-gold-400/40">
+            <button
+              id="mode-1p-btn"
+              type="button"
+              onclick="setPlayerCount(1)"
+              class="touch-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold flex items-center gap-2 bg-gold-400 text-navy-950 cursor-pointer"
+            >
+              <i class="fa-solid fa-user"></i>
+              <span>1 Player (Solo)</span>
+            </button>
+            <button
+              id="mode-2p-btn"
+              type="button"
+              onclick="setPlayerCount(2)"
+              class="touch-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold flex items-center gap-2 text-cream-200 cursor-pointer"
+            >
+              <i class="fa-solid fa-users"></i>
+              <span>2 Player (Kiri vs Kanan)</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 3 Mini-Game Tabs -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 my-4">
+          <button
+            id="minigame-tab-speed"
+            type="button"
+            onclick="selectMiniGame('speed')"
+            class="minigame-tab touch-btn px-4 py-3 rounded-2xl font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 bg-gold-400 text-navy-950 cursor-pointer"
+          >
+            <i class="fa-solid fa-bolt"></i>
+            <span>(a) Adu Cepat (Speed Quiz)</span>
+          </button>
+          <button
+            id="minigame-tab-visual"
+            type="button"
+            onclick="selectMiniGame('visual')"
+            class="minigame-tab touch-btn px-4 py-3 rounded-2xl font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 bg-navy-800 text-cream-200 border border-gold-400/30 cursor-pointer"
+          >
+            <i class="fa-solid fa-image"></i>
+            <span>(b) Pilihan Gambar / Visual Match</span>
+          </button>
+          <button
+            id="minigame-tab-puzzle"
+            type="button"
+            onclick="selectMiniGame('puzzle')"
+            class="minigame-tab touch-btn px-4 py-3 rounded-2xl font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 bg-navy-800 text-cream-200 border border-gold-400/30 cursor-pointer"
+          >
+            <i class="fa-solid fa-puzzle-piece"></i>
+            <span>(c) Susun Puzzle Urutan</span>
+          </button>
+        </div>
+
+        <!-- MINI-GAME (A): ADU CEPAT -->
+        <div id="minigame-speed" class="minigame-panel space-y-4">
+          <div id="speed-1p-board" class="bg-navy-950/90 border border-gold-400/35 rounded-2xl p-5 sm:p-6 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span id="speed-1p-progress" class="text-xs font-extrabold uppercase tracking-wider text-gold-300">Ronde 1 / 6</span>
+              <div class="flex items-center gap-3">
+                <span id="speed-1p-timer" class="px-3 py-1 rounded-lg bg-navy-800 text-gold-300 text-xs font-extrabold border border-gold-400/30">
+                  <i class="fa-solid fa-stopwatch mr-1"></i> 15s
+                </span>
+                <span id="speed-1p-score" class="px-3.5 py-1 rounded-lg bg-gold-400 text-navy-950 text-xs font-extrabold">
+                  Skor: 0
+                </span>
+              </div>
+            </div>
+
+            <div class="bg-navy-900 border border-gold-400/30 rounded-2xl p-5 text-center">
+              <p id="speed-1p-question" class="text-base sm:text-xl font-extrabold text-cream-50"></p>
+              <p id="speed-1p-feedback" class="text-xs font-bold mt-2 min-h-[20px] text-gold-300"></p>
+            </div>
+
+            <div id="speed-1p-options" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+
+            <div class="flex justify-end">
+              <button type="button" onclick="resetSpeedGame()" class="touch-btn px-4 py-2 rounded-xl bg-navy-800 hover:bg-navy-700 text-xs font-extrabold text-cream-100 border border-gold-400/30 cursor-pointer">
+                <i class="fa-solid fa-rotate-right mr-1"></i> Ulangi Adu Cepat
+              </button>
+            </div>
+          </div>
+
+          <!-- Split 2-Player PID Board (Left vs Right) -->
+          <div id="speed-2p-board" class="hidden space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2 bg-navy-950/90 px-4 py-2.5 rounded-2xl border border-gold-400/35">
+              <span id="speed-2p-round" class="text-xs font-extrabold text-gold-300 uppercase">Duel Adu Cepat • Ronde 1 / 6</span>
+              <span id="speed-2p-status" class="text-xs font-bold text-cream-100">Siapa tercepat menjawab benar mendapat +20 poin!</span>
+              <button type="button" onclick="resetSpeedGame()" class="px-3 py-1.5 rounded-lg bg-gold-400 text-navy-950 text-xs font-extrabold cursor-pointer">
+                Reset Duel
+              </button>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+              <!-- Player 1 (Left PID Side) -->
+              <div class="bg-navy-950/95 border-2 border-amber-400/60 rounded-2xl p-4 sm:p-5 flex flex-col justify-between space-y-4">
+                <div class="flex items-center justify-between border-b border-amber-400/25 pb-2.5">
+                  <span class="font-extrabold text-sm text-amber-300 flex items-center gap-2">
+                    <i class="fa-solid fa-shield-halved"></i> PEMAIN 1 (KIRI)
+                  </span>
+                  <span id="speed-p1-score" class="px-3 py-1 rounded-lg bg-amber-400 text-navy-950 font-extrabold text-sm">0 Poin</span>
+                </div>
+                <p id="speed-p1-q" class="text-sm sm:text-base font-extrabold text-cream-50 text-center bg-navy-900 p-4 rounded-xl border border-amber-400/20 min-h-[76px] flex items-center justify-center"></p>
+                <div id="speed-p1-opts" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+              </div>
+
+              <!-- Player 2 (Right PID Side) -->
+              <div class="bg-navy-950/95 border-2 border-sky-400/60 rounded-2xl p-4 sm:p-5 flex flex-col justify-between space-y-4">
+                <div class="flex items-center justify-between border-b border-sky-400/25 pb-2.5">
+                  <span class="font-extrabold text-sm text-sky-300 flex items-center gap-2">
+                    <i class="fa-solid fa-shield-halved"></i> PEMAIN 2 (KANAN)
+                  </span>
+                  <span id="speed-p2-score" class="px-3 py-1 rounded-lg bg-sky-400 text-navy-950 font-extrabold text-sm">0 Poin</span>
+                </div>
+                <p id="speed-p2-q" class="text-sm sm:text-base font-extrabold text-cream-50 text-center bg-navy-900 p-4 rounded-xl border border-sky-400/20 min-h-[76px] flex items-center justify-center"></p>
+                <div id="speed-p2-opts" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MINI-GAME (B): PILIHAN GAMBAR / VISUAL MATCH -->
+        <div id="minigame-visual" class="minigame-panel hidden space-y-4">
+          <div class="bg-navy-950/90 border border-gold-400/35 rounded-2xl p-5 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <span class="text-xs font-extrabold uppercase tracking-wider text-gold-300">Tebak Kartu Visual Beranotasi</span>
+                <h3 id="visual-prompt" class="text-base sm:text-lg font-extrabold text-cream-50 mt-0.5"></h3>
+              </div>
+              <div class="flex items-center gap-2 text-xs font-extrabold">
+                <span id="visual-s1" class="px-3 py-1.5 rounded-xl bg-amber-400 text-navy-950">P1: 0</span>
+                <span id="visual-s2" class="hidden px-3 py-1.5 rounded-xl bg-sky-400 text-navy-950">P2: 0</span>
+                <button type="button" onclick="nextVisualRound()" class="touch-btn px-3.5 py-2 rounded-xl bg-navy-800 hover:bg-navy-700 text-gold-300 border border-gold-400/30 cursor-pointer">
+                  <i class="fa-solid fa-forward-step mr-1"></i> Ronde Baru
+                </button>
+              </div>
+            </div>
+
+            <p id="visual-feedback" class="text-xs font-bold text-gold-300 min-h-[18px]"></p>
+
+            <!-- 1P Visual Cards -->
+            <div id="visual-1p-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+
+            <!-- 2P Split Visual Cards -->
+            <div id="visual-2p-grid" class="hidden grid-cols-1 lg:grid-cols-2 gap-4">
+              <div class="bg-navy-900/90 border-2 border-amber-400/50 rounded-2xl p-4 space-y-3">
+                <div class="text-xs font-extrabold text-amber-300 uppercase">Panel Pemain 1 (Kiri) — Pilih Kartu Sesuai Petunjuk</div>
+                <div id="visual-p1-cards" class="grid grid-cols-2 gap-3"></div>
+              </div>
+              <div class="bg-navy-900/90 border-2 border-sky-400/50 rounded-2xl p-4 space-y-3">
+                <div class="text-xs font-extrabold text-sky-300 uppercase">Panel Pemain 2 (Kanan) — Pilih Kartu Sesuai Petunjuk</div>
+                <div id="visual-p2-cards" class="grid grid-cols-2 gap-3"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MINI-GAME (C): SUSUN PUZZLE URUTAN -->
+        <div id="minigame-puzzle" class="minigame-panel hidden space-y-4">
+          <div class="bg-navy-950/90 border border-gold-400/35 rounded-2xl p-5 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <span class="text-xs font-extrabold uppercase tracking-wider text-gold-300">Susun Urutan / Potongan Puzzle Peristiwa</span>
+                <h3 class="text-base sm:text-lg font-extrabold text-cream-50">
+                  Urutkan potongan peristiwa Tanda Kiamat Kubra dari awal hingga akhir!
+                </h3>
+              </div>
+              <div class="flex items-center gap-2">
+                <span id="puzzle-timer" class="px-3 py-1.5 rounded-xl bg-navy-800 text-gold-300 text-xs font-extrabold border border-gold-400/30">
+                  <i class="fa-solid fa-clock mr-1"></i> <span id="puzzle-sec">0</span>d
+                </span>
+                <button type="button" onclick="initPuzzleBoard()" class="touch-btn px-3.5 py-2 rounded-xl bg-navy-800 hover:bg-navy-700 text-xs font-extrabold text-cream-100 border border-gold-400/30 cursor-pointer">
+                  <i class="fa-solid fa-shuffle mr-1"></i> Acak Ulang
+                </button>
+              </div>
+            </div>
+
+            <div id="puzzle-1p-area" class="space-y-3">
+              <div id="puzzle-1p-list" class="space-y-2.5"></div>
+              <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+                <p id="puzzle-1p-msg" class="text-xs sm:text-sm font-bold text-gold-300"></p>
+                <button type="button" onclick="checkPuzzleOrder(1)" class="touch-btn gold-btn px-5 py-2.5 rounded-xl font-extrabold text-xs sm:text-sm cursor-pointer">
+                  <i class="fa-solid fa-check-double mr-1.5"></i> Periksa Susunan Puzzle
+                </button>
+              </div>
+            </div>
+
+            <div id="puzzle-2p-area" class="hidden grid-cols-1 lg:grid-cols-2 gap-4">
+              <div class="bg-navy-900/90 border-2 border-amber-400/50 rounded-2xl p-4 space-y-3">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-extrabold text-amber-300 uppercase">Pemain 1 (Kiri)</span>
+                  <span id="puzzle-p1-score" class="text-xs font-extrabold px-2.5 py-0.5 rounded bg-amber-400 text-navy-950">0 Poin</span>
+                </div>
+                <div id="puzzle-p1-list" class="space-y-2"></div>
+                <p id="puzzle-p1-msg" class="text-xs font-bold text-amber-200 min-h-[18px]"></p>
+                <button type="button" onclick="checkPuzzleOrder('p1')" class="touch-btn gold-btn w-full py-2.5 rounded-xl font-extrabold text-xs cursor-pointer">
+                  Cek Susunan Pemain 1
+                </button>
+              </div>
+
+              <div class="bg-navy-900/90 border-2 border-sky-400/50 rounded-2xl p-4 space-y-3">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-extrabold text-sky-300 uppercase">Pemain 2 (Kanan)</span>
+                  <span id="puzzle-p2-score" class="text-xs font-extrabold px-2.5 py-0.5 rounded bg-sky-400 text-navy-950">0 Poin</span>
+                </div>
+                <div id="puzzle-p2-list" class="space-y-2"></div>
+                <p id="puzzle-p2-msg" class="text-xs font-bold text-sky-200 min-h-[18px]"></p>
+                <button type="button" onclick="checkPuzzleOrder('p2')" class="touch-btn w-full py-2.5 rounded-xl bg-sky-400 hover:bg-sky-300 text-navy-950 font-extrabold text-xs cursor-pointer">
+                  Cek Susunan Pemain 2
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. HALAMAN SOAL LATIHAN ==================== -->
+    <section id="view-latihan" class="hidden panel-anim space-y-6">
+      <div class="bg-navy-900/95 gold-border rounded-3xl p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-4 border-b border-gold-400/30 pb-5 mb-6">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-widest text-gold-300">Evaluasi Materi Kiamat Kubra</span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl gold-text-grad mt-1">
+              Latihan Soal (10 Pilihan Ganda &amp; 5 Isian Singkat)
+            </h2>
+          </div>
+
+          <div id="quiz-score-summary" class="hidden bg-cream-50 text-navy-950 px-5 py-3 rounded-2xl border-2 border-gold-400 text-right">
+            <div class="text-[11px] font-extrabold uppercase text-gold-600">Nilai Akhir (0–100)</div>
+            <div id="quiz-final-score" class="text-2xl font-black text-navy-950">0</div>
+            <div id="quiz-breakdown" class="text-[11px] font-bold text-navy-800">PG: 0/70 • Isian: 0/30</div>
+          </div>
+        </div>
+
+        <form id="form-latihan" onsubmit="submitLatihan(event)" class="space-y-8">
+          <div>
+            <h3 class="text-sm sm:text-base font-extrabold text-gold-300 uppercase tracking-wider mb-4 flex items-center gap-2">
+              <i class="fa-solid fa-circle-dot"></i> Bagian A: 10 Soal Pilihan Ganda
+            </h3>
+            <div id="pg-container" class="space-y-4"></div>
+          </div>
+
+          <div class="border-t border-gold-400/25 pt-6">
+            <h3 class="text-sm sm:text-base font-extrabold text-gold-300 uppercase tracking-wider mb-4 flex items-center gap-2">
+              <i class="fa-solid fa-pen-to-square"></i> Bagian B: 5 Soal Isian Singkat
+            </h3>
+            <div id="isian-container" class="space-y-4"></div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+            <button type="button" onclick="resetLatihanForm()" class="touch-btn px-5 py-3 rounded-2xl bg-navy-800 hover:bg-navy-700 text-xs sm:text-sm font-extrabold text-cream-100 border border-gold-400/30 cursor-pointer">
+              <i class="fa-solid fa-eraser mr-1.5"></i> Kosongkan Jawaban
+            </button>
+            <button type="submit" class="touch-btn gold-btn px-7 py-3.5 rounded-2xl font-extrabold text-sm uppercase tracking-wider flex items-center gap-2 cursor-pointer">
+              <i class="fa-solid fa-check-circle"></i> Periksa Jawaban &amp; Hitung Nilai
+            </button>
+          </div>
+        </form>
+
+        <!-- Feedback & Pembahasan Tiap Soal -->
+        <div id="quiz-review-panel" class="hidden mt-8 bg-navy-950/90 border-2 border-gold-400/50 rounded-2xl p-5 sm:p-6 space-y-4">
+          <h4 class="font-display font-extrabold text-lg text-gold-300 border-b border-gold-400/25 pb-2">
+            Umpan Balik &amp; Pembahasan Tiap Soal
+          </h4>
+          <div id="quiz-review-list" class="space-y-3 text-xs sm:text-sm"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. HALAMAN REFLEKSI ==================== -->
+    <section id="view-refleksi" class="hidden panel-anim space-y-6">
+      <div class="print-sheet bg-navy-900/95 gold-border rounded-3xl p-6 sm:p-8 space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-4 border-b border-gold-400/30 pb-5">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-widest text-gold-300">Muhasabah &amp; Pengamalan 3 Hikmah</span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl gold-text-grad mt-1">
+              Refleksi Diri Peserta Didik
+            </h2>
+            <p id="refleksi-student-info" class="text-xs sm:text-sm text-cream-200/85 mt-1"></p>
+          </div>
+          <div class="flex gap-2 no-print">
+            <button type="button" onclick="saveReflectionData(true)" class="touch-btn gold-btn px-4 py-2.5 rounded-xl font-extrabold text-xs sm:text-sm flex items-center gap-2 cursor-pointer">
+              <i class="fa-solid fa-floppy-disk"></i> Simpan Refleksi
+            </button>
+            <button type="button" onclick="window.print()" class="touch-btn px-4 py-2.5 rounded-xl bg-navy-800 hover:bg-navy-700 text-gold-300 border border-gold-400/40 font-extrabold text-xs sm:text-sm flex items-center gap-2 cursor-pointer">
+              <i class="fa-solid fa-print"></i> Cetak Ringkasan
+            </button>
+          </div>
+        </div>
+
+        <div id="reflection-saved-banner" class="hidden p-3 rounded-xl bg-emerald-950/80 border border-emerald-400/50 text-emerald-200 text-xs font-bold flex items-center gap-2 no-print">
+          <i class="fa-solid fa-circle-check text-emerald-400"></i>
+          <span>Refleksi diri tersimpan otomatis di perangkat ini.</span>
+        </div>
+
+        <!-- Checklist Sikap Berdasarkan 3 Hikmah Infografis -->
+        <div class="bg-navy-950/85 border border-gold-400/35 rounded-2xl p-5 space-y-3">
+          <h3 class="text-sm font-extrabold text-gold-300 uppercase tracking-wider">
+            Checklist Sikap &amp; Muhasabah (3 Hikmah Tanda Kiamat Kubra)
+          </h3>
+
+          <label class="flex items-start gap-3 p-3.5 rounded-xl bg-navy-900/80 border border-gold-400/20 cursor-pointer">
+            <input id="chk-hikmah-1" type="checkbox" onchange="saveReflectionData(false)" class="mt-1 w-5 h-5 accent-amber-400 rounded cursor-pointer" />
+            <span class="text-xs sm:text-sm text-cream-100 leading-relaxed">
+              <strong>1. Meningkatkan Iman &amp; Taqwa:</strong> Saya bersegera memperbaiki ibadah dan memperbanyak amal saleh selagi pintu taubat masih terbuka sebelum matahari terbit dari barat.
+            </span>
+          </label>
+
+          <label class="flex items-start gap-3 p-3.5 rounded-xl bg-navy-900/80 border border-gold-400/20 cursor-pointer">
+            <input id="chk-hikmah-2" type="checkbox" onchange="saveReflectionData(false)" class="mt-1 w-5 h-5 accent-amber-400 rounded cursor-pointer" />
+            <span class="text-xs sm:text-sm text-cream-100 leading-relaxed">
+              <strong>2. Mawas Diri &amp; Istiqamah:</strong> Saya membentengi diri dari fitnah dan tipu daya akhir zaman melalui ilmu agama, zikir, serta tadabbur Al-Qur'an secara istiqamah.
+            </span>
+          </label>
+
+          <label class="flex items-start gap-3 p-3.5 rounded-xl bg-navy-900/80 border border-gold-400/20 cursor-pointer">
+            <input id="chk-hikmah-3" type="checkbox" onchange="saveReflectionData(false)" class="mt-1 w-5 h-5 accent-amber-400 rounded cursor-pointer" />
+            <span class="text-xs sm:text-sm text-cream-100 leading-relaxed">
+              <strong>3. Keyakinan Janji Allah:</strong> Saya meyakini bahwa kehidupan dunia hanya sementara dan akhirat adalah kekal, sehingga bersikap jujur, amanah, dan penuh tanggung jawab.
+            </span>
+          </label>
+        </div>
+
+        <!-- Written Reflection Input -->
+        <div class="bg-cream-50 text-navy-950 rounded-2xl p-5 sm:p-6 border-2 border-gold-400 space-y-3">
+          <label for="reflection-textarea" class="block text-sm font-extrabold text-navy-950">
+            Catatan Refleksi Tertulis Siswa
+          </label>
+          <p class="text-xs text-navy-800/80">
+            Tuliskan tanda Kiamat Kubra yang paling menyentuh kesadaranmu dan langkah nyata apa yang akan kamu lakukan hari ini.
+          </p>
+          <textarea
+            id="reflection-textarea"
+            rows="4"
+            oninput="saveReflectionData(false)"
+            placeholder="Contoh: Peristiwa matahari terbit dari barat dan tertutupnya pintu taubat mengingatkan saya untuk tidak menunda taubat serta rajin shalat dan membaca Al-Qur'an setiap hari..."
+            class="w-full p-4 rounded-xl bg-white border-2 border-navy-800/20 focus:border-gold-500 focus:outline-none text-xs sm:text-sm font-medium text-navy-950"
+          ></textarea>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PROFESSIONAL FOOTER -->
+  <footer class="bg-navy-950 border-t border-gold-400/35 py-4 px-4 mt-8">
+    <div class="pid-frame flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-cream-200/85">
+      <div class="flex items-center gap-2">
+        <i class="fa-solid fa-certificate text-gold-400"></i>
+        <span>Karya: <strong class="text-gold-300">Mujiburahman, SMPN 1 Kelp. Barat</strong></span>
+      </div>
+      <div class="text-cream-200/70">
+        Mata Pelajaran: Pendidikan Agama Islam &amp; Budi Pekerti • Kelas IX Semester 1
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // DATA MATERI UTAMA (SESUAI INFOGRAFIS KIAMAT KUBRA)
+    // =========================================================================
+    const KIAMAT_SIGNS = [
+      {
+        id: '01',
+        code: '01',
+        title: 'Al-Masih Ad-Dajjal',
+        group: 'fitnah',
+        icon: 'fa-eye',
+        badge: 'Fitnah Terbesar',
+        summary: 'Fitnah terbesar akhir zaman; mengaku Tuhan, menyesatkan umat manusia dengan keajaiban semu.',
+        annotation: 'Menguji keimanan manusia melalui tipu daya dan keajaiban semu hingga datang pertolongan Allah.'
+      },
+      {
+        id: '02',
+        code: '02',
+        title: 'Turunnya Nabi Isa AS',
+        group: 'fitnah',
+        icon: 'fa-mosque',
+        badge: 'Menara Putih Damaskus',
+        summary: 'Turun di Menara Putih Damaskus untuk membunuh Dajjal, menegakkan syariat Islam, membawa keadilan.',
+        annotation: 'Menghancurkan kebatilan dan kezaliman serta menegakkan syariat dan keadilan di muka bumi.'
+      },
+      {
+        id: '03',
+        code: '03',
+        title: "Ya'juj & Ma'juj",
+        group: 'fitnah',
+        icon: 'fa-people-group',
+        badge: 'Dinding Zulqarnain Runtuh',
+        summary: 'Kaum perusak yang keluar setelah dinding pembatas (Zulqarnain) runtuh; meminum habis air dan merusak bumi.',
+        annotation: 'Keluar secara massal setelah penghalang runtuh dan menimbulkan kerusakan besar di bumi.'
+      },
+      {
+        id: '06',
+        code: '06',
+        title: 'Ad-Dukhan (Kabut Asap)',
+        group: 'alam',
+        icon: 'fa-smog',
+        badge: '40 Hari Kabut Asap',
+        summary: 'Asap pekat menyelimuti bumi selama 40 hari; membuat kaum kafir menderita, bagi mukmin seperti flu ringan.',
+        annotation: 'Perbedaan dampak yang nyata antara kaum kafir yang menderita dan orang beriman yang diringankan.'
+      },
+      {
+        id: '04',
+        code: '04',
+        title: 'Matahari Terbit dari Barat',
+        group: 'alam',
+        icon: 'fa-sun',
+        badge: 'QS. Al-An’am: 158',
+        summary: 'Pintu taubat ditutup bagi semua manusia. Iman seseorang setelah peristiwa ini tidak lagi diterima (QS. Al-An’am: 158).',
+        annotation: 'Titik balik kosmik yang menandakan tertutupnya pintu taubat bagi seluruh umat manusia.'
+      },
+      {
+        id: '07-09',
+        code: '07–09',
+        title: 'Tiga Penenggelaman Bumi',
+        group: 'alam',
+        icon: 'fa-earth-americas',
+        badge: 'Timur, Barat & Jazirah Arab',
+        summary: 'Terjadinya 3 amblasnya bumi/gempa penenggelaman tanah yang dahsyat di Timur, Barat, dan Jazirah Arab.',
+        annotation: 'Tiga peristiwa khaf (amblasnya/penenggelaman bumi) di tiga wilayah geografis besar.'
+      },
+      {
+        id: '05',
+        code: '05',
+        title: 'Dabbah Al-Ard',
+        group: 'alam',
+        icon: 'fa-paw',
+        badge: 'Hewan Melata Berbicara',
+        summary: 'Binatang melata dari perut bumi yang bisa berbicara, memberi tanda pembeda antara orang beriman & kafir.',
+        annotation: 'Muncul dari perut bumi dengan kemampuan berbicara sebagai tanda pembeda iman dan kekufuran.'
+      },
+      {
+        id: '10',
+        code: '10',
+        title: 'Api Besar dari Yaman',
+        group: 'alam',
+        icon: 'fa-fire-flame-curved',
+        badge: 'Kawah Aden, Yaman',
+        summary: 'Api besar keluar dari kawah Aden, Yaman, menggiring seluruh umat manusia menuju Padang Mahsyar.',
+        annotation: 'Penutup rangkaian tanda besar yang menggiring manusia berkumpul menuju Padang Mahsyar.'
+      }
+    ];
+
+    // Urutan kronologis 10 peristiwa untuk game susun puzzle
+    const CHRONOLOGY_ITEMS = [
+      { step: 1, label: '01. Al-Masih Ad-Dajjal (fitnah terbesar akhir zaman & mengaku Tuhan)' },
+      { step: 2, label: '02. Turunnya Nabi Isa AS di Menara Putih Damaskus membunuh Dajjal' },
+      { step: 3, label: "03. Ya'juj & Ma'juj keluar setelah dinding pembatas Zulqarnain runtuh" },
+      { step: 4, label: '04. Matahari Terbit dari Barat & pintu taubat ditutup (QS. Al-An’am: 158)' },
+      { step: 5, label: '05. Dabbah Al-Ard keluar dari perut bumi memberi tanda pembeda' },
+      { step: 6, label: '06. Ad-Dukhan (Kabut Asap pekat menyelimuti bumi selama 40 hari)' },
+      { step: 7, label: '07–09. Tiga Penenggelaman Bumi di Timur, Barat, dan Jazirah Arab' },
+      { step: 8, label: '10. Api Besar dari kawah Aden, Yaman menggiring ke Padang Mahsyar' }
+    ];
+
+    // =========================================================================
+    // 10 SOAL PILIHAN GANDA & 5 SOAL ISIAN SINGKAT
+    // =========================================================================
+    const PG_QUESTIONS = [
+      {
+        q: 'Siapakah sahabat yang meriwayatkan Hadits Riwayat Muslim tentang 10 tanda besar Kiamat Kubra pada infografis?',
+        opts: ['Abu Hurairah RA', 'Hudzaifah bin Usaid Al-Ghifari RA', 'Umar bin Khattab RA', 'Anas bin Malik RA'],
+        ans: 1,
+        exp: 'Rujukan hadits pada infografis adalah Hadits Riwayat Muslim dari Hudzaifah bin Usaid Al-Ghifari RA.'
+      },
+      {
+        q: 'Apa arti Kiamat Kubra menurut materi infografis?',
+        opts: [
+          'Bencana lokal yang menimpa satu kota saja',
+          'Kehancuran total alam semesta beserta seluruh isinya dan berakhirnya kehidupan dunia fana',
+          'Wafatnya seseorang sebelum hari akhir',
+          'Turunnya hujan lebat disertai angin kencang'
+        ],
+        ans: 1,
+        exp: 'Kiamat Kubra adalah kehancuran total alam semesta beserta seluruh isinya yang menandai berakhirnya kehidupan dunia fana.'
+      },
+      {
+        q: 'Bagaimana sifat fitnah Al-Masih Ad-Dajjal pada tanda nomor 01?',
+        opts: [
+          'Fitnah terbesar akhir zaman; mengaku Tuhan dan menyesatkan manusia dengan keajaiban semu',
+          'Hanya terjadi di bawah laut selama 3 hari',
+          'Berupa kemarau panjang di kutub utara',
+          'Menghapus seluruh tulisan di bumi tanpa keajaiban'
+        ],
+        ans: 0,
+        exp: 'Al-Masih Ad-Dajjal merupakan fitnah terbesar akhir zaman yang mengaku Tuhan dan menyesatkan manusia dengan keajaiban semu.'
+      },
+      {
+        q: 'Di manakah Nabi Isa AS turun untuk membunuh Dajjal dan menegakkan keadilan?',
+        opts: ['Gua Hira', 'Menara Putih Damaskus', 'Bukit Uhud', 'Masjid Quba'],
+        ans: 1,
+        exp: 'Nabi Isa AS turun di Menara Putih Damaskus untuk membunuh Dajjal, menegakkan syariat Islam, dan membawa keadilan.'
+      },
+      {
+        q: "Peristiwa apakah yang memicu keluarnya kaum perusak Ya'juj & Ma'juj?",
+        opts: [
+          'Runtuhnya dinding pembatas Zulqarnain',
+          'Meletusnya gunung di Jazirah Arab',
+          'Keringnya seluruh sungai di dunia',
+          'Berakhirnya malam selama setahun'
+        ],
+        ans: 0,
+        exp: "Ya'juj & Ma'juj keluar sebagai kaum perusak setelah dinding pembatas (Zulqarnain) runtuh."
+      },
+      {
+        q: 'Apa konsekuensi penting ketika Matahari Terbit dari Barat sesuai QS. Al-An’am: 158?',
+        opts: [
+          'Siang menjadi lebih pendek dua jam',
+          'Pintu taubat ditutup bagi semua manusia dan iman setelahnya tidak lagi diterima',
+          'Lautan berubah menjadi daratan subur',
+          'Seluruh gunung menjadi rata seketika'
+        ],
+        ans: 1,
+        exp: 'Ketika matahari terbit dari barat, pintu taubat ditutup bagi semua manusia dan iman seseorang setelah peristiwa itu tidak diterima (QS. Al-An’am: 158).'
+      },
+      {
+        q: 'Apa peran Dabbah Al-Ard (tanda nomor 05) menurut infografis?',
+        opts: [
+          'Binatang melata dari perut bumi yang bisa berbicara dan memberi tanda pembeda antara orang beriman & kafir',
+          'Membawa awan hujan ke wilayah gurun',
+          'Menjaga pintu surga sejak awal penciptaan',
+          'Menghancurkan menara di kota Mekah'
+        ],
+        ans: 0,
+        exp: 'Dabbah Al-Ard adalah binatang melata dari perut bumi yang dapat berbicara dan memberi tanda pembeda antara orang beriman dan kafir.'
+      },
+      {
+        q: 'Berapa lama kabut asap pekat (Ad-Dukhan) menyelimuti bumi dan bagaimana dampaknya bagi mukmin?',
+        opts: [
+          '7 hari; membuat semua orang pingsan',
+          '40 hari; kaum kafir menderita, sedangkan bagi mukmin seperti flu ringan',
+          '100 hari; tidak terasa oleh siapa pun',
+          '3 hari; membekukan seluruh lautan'
+        ],
+        ans: 1,
+        exp: 'Ad-Dukhan menyelimuti bumi selama 40 hari; kaum kafir menderita, sedangkan bagi mukmin terasa seperti flu ringan.'
+      },
+      {
+        q: 'Di wilayah manakah terjadinya tiga penenggelaman bumi (tanda nomor 07–09)?',
+        opts: [
+          'Timur, Barat, dan Jazirah Arab',
+          'Kutub Utara, Kutub Selatan, dan Samudra Pasifik',
+          'Eropa Utara, Amerika Selatan, dan Australia',
+          'Afrika Tengah, Asia Tengah, dan Antartika'
+        ],
+        ans: 0,
+        exp: 'Tiga penenggelaman bumi terjadi di Timur, Barat, dan Jazirah Arab.'
+      },
+      {
+        q: 'Dari manakah api besar keluar pada tanda nomor 10 dan ke manakah manusia digiring?',
+        opts: [
+          'Dari dasar laut; menggiring manusia ke pegunungan',
+          'Dari kawah Aden, Yaman; menggiring seluruh umat manusia menuju Padang Mahsyar',
+          'Dari gurun pasir; menggiring manusia ke pesisir',
+          'Dari langit utara; menghentikan seluruh pergerakan'
+        ],
+        ans: 1,
+        exp: 'Api besar keluar dari kawah Aden, Yaman, menggiring seluruh umat manusia menuju Padang Mahsyar.'
+      }
+    ];
+
+    const ISIAN_QUESTIONS = [
+      {
+        q: 'Siapakah tokoh pendusta akhir zaman pada tanda nomor 01 yang mengaku sebagai Tuhan?',
+        keywords: ['dajjal', 'al-masih ad-dajjal', 'al masih ad dajjal'],
+        answerDisplay: 'Al-Masih Ad-Dajjal',
+        exp: 'Tanda nomor 01 adalah Al-Masih Ad-Dajjal yang mengaku Tuhan dan membawa fitnah terbesar akhir zaman.'
+      },
+      {
+        q: 'Di kota manakah terdapat Menara Putih tempat turunnya Nabi Isa AS?',
+        keywords: ['damaskus'],
+        answerDisplay: 'Damaskus',
+        exp: 'Nabi Isa AS turun di Menara Putih Damaskus untuk membunuh Dajjal dan menegakkan keadilan.'
+      },
+      {
+        q: 'Apa nama peristiwa kabut asap pekat yang menyelimuti bumi selama 40 hari?',
+        keywords: ['ad-dukhan', 'ad dukhan', 'dukhan', 'kabut asap'],
+        answerDisplay: 'Ad-Dukhan (Kabut Asap)',
+        exp: 'Peristiwa tersebut dinamakan Ad-Dukhan (Kabut Asap) yang berlangsung selama 40 hari.'
+      },
+      {
+        q: 'Dari kawah manakah api besar keluar pada tanda nomor 10 untuk menggiring manusia ke Padang Mahsyar?',
+        keywords: ['aden', 'yaman', 'kawah aden', 'aden yaman'],
+        answerDisplay: 'Kawah Aden, Yaman',
+        exp: 'Api besar keluar dari kawah Aden, Yaman, menggiring seluruh umat manusia menuju Padang Mahsyar.'
+      },
+      {
+        q: 'Sebutkan salah satu dari 3 hikmah beriman pada tanda Kiamat Kubra pada infografis!',
+        keywords: ['iman', 'takwa', 'taqwa', 'mawas diri', 'istiqamah', 'janji allah', 'keyakinan'],
+        answerDisplay: 'Meningkatkan Iman & Taqwa / Mawas Diri & Istiqamah / Keyakinan Janji Allah',
+        exp: 'Tiga hikmah utama: (1) Meningkatkan Iman & Taqwa, (2) Mawas Diri & Istiqamah, dan (3) Keyakinan Janji Allah.'
+      }
+    ];
+
+    // =========================================================================
+    // STATE APLIKASI
+    // =========================================================================
+    const SESSION_KEY = 'mpi_kiamat_kubra_session_v1';
+    const REFLECTION_KEY = 'mpi_kiamat_kubra_reflection_v1';
+
+    let studentSession = null;
+    let activeTab = 'identitas';
+    let speechEnabled = true;
+
+    // Game State
+    let playerCount = 1;
+    let activeMiniGame = 'speed';
+
+    // Speed Quiz State
+    const SPEED_POOL = [
+      {
+        q: 'Siapa yang meriwayatkan hadits 10 tanda Kiamat Kubra pada infografis?',
+        opts: ['Hudzaifah bin Usaid Al-Ghifari RA', 'Bilal bin Rabah RA', 'Salman Al-Farisi RA', 'Jabir bin Abdullah RA'],
+        ans: 0
+      },
+      {
+        q: 'Nabi Isa AS turun untuk membunuh Dajjal di...',
+        opts: ['Menara Putih Damaskus', 'Bukit Safa', 'Masjid Nabawi', 'Kota Madinah'],
+        ans: 0
+      },
+      {
+        q: 'Dinding pembatas siapa yang runtuh sebelum keluarnya Ya’juj & Ma’juj?',
+        opts: ['Zulqarnain', 'Sulaiman AS', 'Musa AS', 'Ibrahim AS'],
+        ans: 0
+      },
+      {
+        q: 'Ayat Al-Qur’an yang disebut pada tanda Matahari Terbit dari Barat adalah...',
+        opts: ['QS. Al-An’am: 158', 'QS. Al-Ikhlas: 1', 'QS. Al-Fatihah: 1', 'QS. An-Nas: 1'],
+        ans: 0
+      },
+      {
+        q: 'Berapa lama asap pekat Ad-Dukhan menyelimuti bumi?',
+        opts: ['40 hari', '3 hari', '7 malam', '100 tahun'],
+        ans: 0
+      },
+      {
+        q: 'Api besar keluar dari kawah Aden, Yaman menuju...',
+        opts: ['Padang Mahsyar', 'Laut Merah', 'Pegunungan Sinai', 'Kota Baghdad'],
+        ans: 0
+      }
+    ];
+    let speedRound = 0;
+    let speedTimerId = null;
+    let speedSecondsLeft = 15;
+    let speedScore1P = 0;
+    let speedScoreP1 = 0;
+    let speedScoreP2 = 0;
+    let speedRoundLocked2P = false;
+
+    // Visual Match State
+    let visualTarget = null;
+    let visualScoreP1 = 0;
+    let visualScoreP2 = 0;
+
+    // Puzzle State
+    let puzzleList1P = [];
+    let puzzleListP1 = [];
+    let puzzleListP2 = [];
+    let puzzleScoreP1 = 0;
+    let puzzleScoreP2 = 0;
+    let puzzleTimerId = null;
+    let puzzleSeconds = 0;
+
+    // =========================================================================
+    // SPEECH HELPER (WEB SPEECH API WITH SAFE FALLBACK)
+    // =========================================================================
+    function toggleSpeech() {
+      speechEnabled = !speechEnabled;
+      const icon = document.getElementById('speech-icon');
+      const label = document.getElementById('speech-label');
+      if (speechEnabled) {
+        icon.className = 'fa-solid fa-volume-high';
+        label.textContent = 'Suara: ON';
+      } else {
+        icon.className = 'fa-solid fa-volume-xmark';
+        label.textContent = 'Suara: OFF';
+        if ('speechSynthesis' in window) {
+          window.speechSynthesis.cancel();
+        }
+      }
+    }
+
+    function speakIndonesian(text) {
+      if (!speechEnabled) return;
+      if (!('speechSynthesis' in window)) return;
+      try {
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = 'id-ID';
+        utter.rate = 0.98;
+        window.speechSynthesis.speak(utter);
+      } catch (_) {
+        // Fallback aman jika browser/perangkat memblokir atau tidak mendukung TTS
+      }
+    }
+
+    // =========================================================================
+    // LOGIN & SESSION MANAGEMENT
+    // =========================================================================
+    function handleLoginSubmit(e) {
+      e.preventDefault();
+      const namaInput = document.getElementById('input-nama').value.trim();
+      const absenInput = document.getElementById('input-absen').value.trim();
+      const kelasInput = document.getElementById('input-kelas').value;
+      const errBox = document.getElementById('login-error-msg');
+      const errText = document.getElementById('login-error-text');
+
+      const absenNum = Number(absenInput);
+      if (!namaInput || namaInput.length < 2) {
+        errText.textContent = 'Mohon masukkan Nama Lengkap Siswa (minimal 2 karakter).';
+        errBox.classList.remove('hidden');
+        return;
+      }
+      if (!absenInput || !Number.isInteger(absenNum) || absenNum < 1 || absenNum > 60) {
+        errText.textContent = 'Mohon masukkan No. Absen berupa angka antara 1 sampai 60.';
+        errBox.classList.remove('hidden');
+        return;
+      }
+
+      errBox.classList.add('hidden');
+      studentSession = {
+        nama: namaInput,
+        absen: absenNum,
+        kelas: kelasInput || 'Kelas IX',
+        loginAt: new Date().toISOString()
+      };
+
+      try {
+        localStorage.setItem(SESSION_KEY, JSON.stringify(studentSession));
+      } catch (_) {}
+
+      applySessionUI();
+      switchTab('identitas');
+    }
+
+    function applySessionUI() {
+      const pill = document.getElementById('student-session-pill');
+      const switchBtn = document.getElementById('btn-switch-student');
+      const nav = document.getElementById('main-nav');
+      const refInfo = document.getElementById('refleksi-student-info');
+
+      if (studentSession) {
+        document.getElementById('header-student-name').textContent = `Assalamu'alaikum, ${studentSession.nama}`;
+        document.getElementById('header-student-meta').textContent = `Absen ${studentSession.absen} • ${studentSession.kelas}`;
+        pill.classList.remove('hidden');
+        pill.classList.add('flex');
+        switchBtn.classList.remove('hidden');
+        switchBtn.classList.add('flex');
+        nav.classList.remove('hidden');
+        if (refInfo) {
+          refInfo.textContent = `Siswa: ${studentSession.nama} • No. Absen ${studentSession.absen} • ${studentSession.kelas}`;
+        }
+      } else {
+        pill.classList.add('hidden');
+        pill.classList.remove('flex');
+        switchBtn.classList.add('hidden');
+        switchBtn.classList.remove('flex');
+        nav.classList.add('hidden');
+      }
+    }
+
+    function goToLogin() {
+      if ('speechSynthesis' in window) {
+        try { window.speechSynthesis.cancel(); } catch (_) {}
+      }
+      clearInterval(speedTimerId);
+      clearInterval(puzzleTimerId);
+      document.querySelectorAll('main > section').forEach((sec) => sec.classList.add('hidden'));
+      document.getElementById('view-login').classList.remove('hidden');
+      document.getElementById('main-nav').classList.add('hidden');
+      if (studentSession) {
+        document.getElementById('input-nama').value = studentSession.nama;
+        document.getElementById('input-absen').value = studentSession.absen;
+        document.getElementById('input-kelas').value = studentSession.kelas;
+      }
+    }
+
+    // =========================================================================
+    // TAB NAVIGATION
+    // =========================================================================
+    function switchTab(tabName) {
+      if (!studentSession && tabName !== 'login') {
+        goToLogin();
+        return;
+      }
+
+      activeTab = tabName;
+      document.querySelectorAll('main > section').forEach((sec) => sec.classList.add('hidden'));
+      document.getElementById(`view-${tabName}`).classList.remove('hidden');
+
+      document.querySelectorAll('.nav-pill').forEach((btn) => {
+        const isCurrent = btn.getAttribute('data-tab') === tabName;
+        if (isCurrent) {
+          btn.className = 'nav-pill touch-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold flex items-center gap-2 whitespace-nowrap gold-btn cursor-pointer';
+        } else {
+          btn.className = 'nav-pill touch-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold flex items-center gap-2 whitespace-nowrap bg-navy-800/90 hover:bg-navy-700 text-cream-200 border border-gold-400/25 cursor-pointer';
+        }
+      });
+
+      if (tabName === 'game') {
+        startPuzzleTimer();
+        if (activeMiniGame === 'speed') {
+          startSpeedTimer1P();
+        }
+      } else {
+        clearInterval(speedTimerId);
+        clearInterval(puzzleTimerId);
+      }
+    }
+
+    // =========================================================================
+    // MATERI RENDERING & FILTERING
+    // =========================================================================
+    function renderTimelineStrip() {
+      const strip = document.getElementById('timeline-strip');
+      strip.innerHTML = KIAMAT_SIGNS.map((sign) => `
+        <button
+          type="button"
+          onclick="focusSignCard('${sign.id}')"
+          class="px-2.5 py-2 rounded-xl bg-navy-950 hover:bg-navy-800 border border-gold-400/30 text-left transition cursor-pointer"
+        >
+          <div class="text-[11px] font-black text-gold-300">${sign.code}</div>
+          <div class="text-xs font-bold text-cream-100 truncate">${sign.title}</div>
+        </button>
+      `).join('');
+    }
+
+    function renderSignsGrid(filterGroup = 'all') {
+      const grid = document.getElementById('signs-grid');
+      const filtered = filterGroup === 'all'
+        ? KIAMAT_SIGNS
+        : KIAMAT_SIGNS.filter((item) => item.group === filterGroup);
+
+      grid.innerHTML = filtered.map((sign) => `
+        <article
+          id="sign-card-${sign.id}"
+          class="bg-navy-900/90 gold-border rounded-2xl p-5 flex flex-col justify-between space-y-4 transition hover:border-gold-300"
+        >
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-lg gold-btn font-black text-xs">
+                TANDA ${sign.code}
+              </span>
+              <span class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-navy-950 text-gold-300 border border-gold-400/30">
+                ${sign.badge}
+              </span>
+            </div>
+
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-xl bg-navy-950 border border-gold-400/40 flex items-center justify-center text-gold-300 text-lg shrink-0">
+                <i class="fa-solid ${sign.icon}"></i>
+              </div>
+              <h3 class="font-extrabold text-base sm:text-lg text-cream-50 leading-snug">
+                ${sign.title}
+              </h3>
+            </div>
+
+            <p class="text-xs sm:text-sm text-cream-100/95 leading-relaxed">
+              ${sign.summary}
+            </p>
+
+            <div class="bg-navy-950/80 border border-gold-400/20 rounded-xl p-3 text-xs text-gold-300/95">
+              <span class="font-extrabold uppercase tracking-wider block text-[10px] text-gold-400 mb-0.5">
+                <i class="fa-solid fa-tag mr-1"></i> Catatan Anotasi
+              </span>
+              ${sign.annotation}
+            </div>
+          </div>
+
+          <button
+            type="button"
+            onclick="speakIndonesian('Tanda ${sign.code}: ${sign.title}. ${sign.summary}')"
+            class="touch-btn w-full py-2.5 px-3 rounded-xl bg-navy-800 hover:bg-navy-700 border border-gold-400/35 text-xs font-extrabold text-gold-300 flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <i class="fa-solid fa-volume-high"></i>
+            <span>Dengarkan Penjelasan</span>
+          </button>
+        </article>
+      `).join('');
+    }
+
+    function filterSigns(group) {
+      document.querySelectorAll('.filter-chip').forEach((btn) => {
+        btn.className = 'filter-chip px-3.5 py-1.5 rounded-xl text-xs font-extrabold bg-navy-800 text-cream-200 border border-gold-400/30 cursor-pointer';
+      });
+      const activeBtn = document.getElementById(`filter-${group}`);
+      if (activeBtn) {
+        activeBtn.className = 'filter-chip px-3.5 py-1.5 rounded-xl text-xs font-extrabold bg-gold-400 text-navy-950 cursor-pointer';
+      }
+      renderSignsGrid(group);
+    }
+
+    function focusSignCard(id) {
+      filterSigns('all');
+      const card = document.getElementById(`sign-card-${id}`);
+      if (card) {
+        card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        card.classList.add('ring-2', 'ring-gold-300');
+        setTimeout(() => card.classList.remove('ring-2', 'ring-gold-300'), 1400);
+      }
+    }
+
+    // =========================================================================
+    // GAME EDUKASI (1P & 2P PID 16:9)
+    // =========================================================================
+    function setPlayerCount(count) {
+      playerCount = count;
+      const btn1 = document.getElementById('mode-1p-btn');
+      const btn2 = document.getElementById('mode-2p-btn');
+
+      if (count === 1) {
+        btn1.className = 'touch-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold flex items-center gap-2 bg-gold-400 text-navy-950 cursor-pointer';
+        btn2.className = 'touch-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold flex items-center gap-2 text-cream-200 cursor-pointer';
+      } else {
+        btn2.className = 'touch-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold flex items-center gap-2 bg-gold-400 text-navy-950 cursor-pointer';
+        btn1.className = 'touch-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold flex items-center gap-2 text-cream-200 cursor-pointer';
+      }
+
+      syncMiniGamePlayerLayouts();
+    }
+
+    function selectMiniGame(gameName) {
+      activeMiniGame = gameName;
+      document.querySelectorAll('.minigame-panel').forEach((p) => p.classList.add('hidden'));
+      document.getElementById(`minigame-${gameName}`).classList.remove('hidden');
+
+      document.querySelectorAll('.minigame-tab').forEach((t) => {
+        t.className = 'minigame-tab touch-btn px-4 py-3 rounded-2xl font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 bg-navy-800 text-cream-200 border border-gold-400/30 cursor-pointer';
+      });
+      const activeTabBtn = document.getElementById(`minigame-tab-${gameName}`);
+      if (activeTabBtn) {
+        activeTabBtn.className = 'minigame-tab touch-btn px-4 py-3 rounded-2xl font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 bg-gold-400 text-navy-950 cursor-pointer';
+      }
+
+      if (gameName === 'speed') {
+        startSpeedTimer1P();
+      } else {
+        clearInterval(speedTimerId);
+      }
+
+      syncMiniGamePlayerLayouts();
+    }
+
+    function syncMiniGamePlayerLayouts() {
+      const isTwo = playerCount === 2;
+
+      // Speed
+      document.getElementById('speed-1p-board').classList.toggle('hidden', isTwo);
+      document.getElementById('speed-2p-board').classList.toggle('hidden', !isTwo);
+
+      // Visual
+      document.getElementById('visual-1p-grid').classList.toggle('hidden', isTwo);
+      document.getElementById('visual-2p-grid').classList.toggle('hidden', !isTwo);
+      document.getElementById('visual-2p-grid').classList.toggle('grid', isTwo);
+      document.getElementById('visual-s2').classList.toggle('hidden', !isTwo);
+
+      // Puzzle
+      document.getElementById('puzzle-1p-area').classList.toggle('hidden', isTwo);
+      document.getElementById('puzzle-2p-area').classList.toggle('hidden', !isTwo);
+      document.getElementById('puzzle-2p-area').classList.toggle('grid', isTwo);
+    }
+
+    // --- (a) Adu Cepat ---
+    function resetSpeedGame() {
+      speedRound = 0;
+      speedScore1P = 0;
+      speedScoreP1 = 0;
+      speedScoreP2 = 0;
+      speedRoundLocked2P = false;
+      renderSpeedRound();
+      startSpeedTimer1P();
+    }
+
+    function startSpeedTimer1P() {
+      clearInterval(speedTimerId);
+      if (activeTab !== 'game' || activeMiniGame !== 'speed' || playerCount !== 1) return;
+      if (speedRound >= SPEED_POOL.length) return;
+
+      speedSecondsLeft = 15;
+      document.getElementById('speed-1p-timer').innerHTML = `<i class="fa-solid fa-stopwatch mr-1"></i> ${speedSecondsLeft}s`;
+
+      speedTimerId = setInterval(() => {
+        speedSecondsLeft -= 1;
+        const timerEl = document.getElementById('speed-1p-timer');
+        if (timerEl) {
+          timerEl.innerHTML = `<i class="fa-solid fa-stopwatch mr-1"></i> ${Math.max(0, speedSecondsLeft)}s`;
+        }
+        if (speedSecondsLeft <= 0) {
+          clearInterval(speedTimerId);
+          speedRound += 1;
+          renderSpeedRound();
+          startSpeedTimer1P();
+        }
+      }, 1000);
+    }
+
+    function renderSpeedRound() {
+      const total = SPEED_POOL.length;
+      document.getElementById('speed-1p-score').textContent = `Skor: ${speedScore1P}`;
+      document.getElementById('speed-p1-score').textContent = `${speedScoreP1} Poin`;
+      document.getElementById('speed-p2-score').textContent = `${speedScoreP2} Poin`;
+
+      if (speedRound >= total) {
+        clearInterval(speedTimerId);
+        document.getElementById('speed-1p-progress').textContent = 'Permainan Selesai!';
+        document.getElementById('speed-1p-question').textContent = `Skor Akhir Anda: ${speedScore1P} dari ${total * 20} poin.`;
+        document.getElementById('speed-1p-options').innerHTML = '';
+
+        let duelResult = 'Seri!';
+        if (speedScoreP1 > speedScoreP2) duelResult = 'Pemenang: Pemain 1 (Kiri)!';
+        else if (speedScoreP2 > speedScoreP1) duelResult = 'Pemenang: Pemain 2 (Kanan)!';
+
+        document.getElementById('speed-2p-round').textContent = 'Duel Selesai!';
+        document.getElementById('speed-2p-status').textContent = `${duelResult} (P1: ${speedScoreP1} vs P2: ${speedScoreP2})`;
+        document.getElementById('speed-p1-q').textContent = duelResult;
+        document.getElementById('speed-p2-q').textContent = duelResult;
+        document.getElementById('speed-p1-opts').innerHTML = '';
+        document.getElementById('speed-p2-opts').innerHTML = '';
+        return;
+      }
+
+      speedRoundLocked2P = false;
+      const item = SPEED_POOL[speedRound];
+      document.getElementById('speed-1p-progress').textContent = `Ronde ${speedRound + 1} / ${total}`;
+      document.getElementById('speed-1p-question').textContent = item.q;
+      document.getElementById('speed-1p-feedback').textContent = '';
+
+      document.getElementById('speed-1p-options').innerHTML = item.opts.map((opt, idx) => `
+        <button
+          type="button"
+          onclick="answerSpeed1P(${idx})"
+          class="touch-btn p-3.5 rounded-xl bg-navy-800 hover:bg-navy-700 border border-gold-400/35 text-xs sm:text-sm font-extrabold text-cream-50 text-left cursor-pointer"
+        >
+          ${opt}
+        </button>
+      `).join('');
+
+      document.getElementById('speed-2p-round').textContent = `Duel Adu Cepat • Ronde ${speedRound + 1} / ${total}`;
+      document.getElementById('speed-2p-status').textContent = 'Tekan jawaban benar paling cepat!';
+      document.getElementById('speed-p1-q').textContent = item.q;
+      document.getElementById('speed-p2-q').textContent = item.q;
+
+      document.getElementById('speed-p1-opts').innerHTML = item.opts.map((opt, idx) => `
+        <button
+          type="button"
+          onclick="answerSpeed2P(1, ${idx})"
+          class="touch-btn p-3 rounded-xl bg-navy-800 hover:bg-amber-500/20 border border-amber-400/45 text-xs font-extrabold text-cream-50 cursor-pointer"
+        >
+          ${opt}
+        </button>
+      `).join('');
+
+      document.getElementById('speed-p2-opts').innerHTML = item.opts.map((opt, idx) => `
+        <button
+          type="button"
+          onclick="answerSpeed2P(2, ${idx})"
+          class="touch-btn p-3 rounded-xl bg-navy-800 hover:bg-sky-500/20 border border-sky-400/45 text-xs font-extrabold text-cream-50 cursor-pointer"
+        >
+          ${opt}
+        </button>
+      `).join('');
+    }
+
+    function answerSpeed1P(idx) {
+      clearInterval(speedTimerId);
+      const item = SPEED_POOL[speedRound];
+      const fb = document.getElementById('speed-1p-feedback');
+      if (idx === item.ans) {
+        speedScore1P += 20;
+        fb.textContent = 'Benar! +20 poin.';
+      } else {
+        fb.textContent = `Kurang tepat. Jawaban benar: ${item.opts[item.ans]}`;
+      }
+      document.getElementById('speed-1p-score').textContent = `Skor: ${speedScore1P}`;
+      setTimeout(() => {
+        speedRound += 1;
+        renderSpeedRound();
+        startSpeedTimer1P();
+      }, 850);
+    }
+
+    function answerSpeed2P(playerNum, idx) {
+      if (speedRoundLocked2P || speedRound >= SPEED_POOL.length) return;
+      const item = SPEED_POOL[speedRound];
+      const statusEl = document.getElementById('speed-2p-status');
+
+      if (idx === item.ans) {
+        speedRoundLocked2P = true;
+        if (playerNum === 1) {
+          speedScoreP1 += 20;
+          statusEl.textContent = `Pemain 1 (Kiri) tercepat menjawab benar! (+20 Poin)`;
+        } else {
+          speedScoreP2 += 20;
+          statusEl.textContent = `Pemain 2 (Kanan) tercepat menjawab benar! (+20 Poin)`;
+        }
+        document.getElementById('speed-p1-score').textContent = `${speedScoreP1} Poin`;
+        document.getElementById('speed-p2-score').textContent = `${speedScoreP2} Poin`;
+        setTimeout(() => {
+          speedRound += 1;
+          renderSpeedRound();
+        }, 850);
+      } else {
+        statusEl.textContent = `Pemain ${playerNum} salah pilih! Lawan masih bisa menjawab.`;
+      }
+    }
+
+    // --- (b) Pilihan Gambar / Visual Match ---
+    function nextVisualRound() {
+      const idx = Math.floor(Math.random() * KIAMAT_SIGNS.length);
+      visualTarget = KIAMAT_SIGNS[idx];
+      document.getElementById('visual-prompt').textContent = `Petunjuk: ${visualTarget.summary}`;
+      document.getElementById('visual-feedback').textContent = '';
+
+      const choices = [...KIAMAT_SIGNS].sort(() => Math.random() - 0.5).slice(0, 4);
+      if (!choices.some((c) => c.id === visualTarget.id)) {
+        choices[0] = visualTarget;
+        choices.sort(() => Math.random() - 0.5);
+      }
+
+      const cardMarkup = (who) => choices.map((c) => `
+        <button
+          type="button"
+          onclick="checkVisualChoice('${who}', '${c.id}')"
+          class="touch-btn p-4 rounded-2xl bg-navy-800 hover:bg-navy-700 border border-gold-400/35 flex flex-col items-center text-center gap-2 cursor-pointer"
+        >
+          <div class="w-12 h-12 rounded-xl bg-navy-950 border border-gold-400/40 flex items-center justify-center text-gold-300 text-xl">
+            <i class="fa-solid ${c.icon}"></i>
+          </div>
+          <span class="text-[11px] font-black text-gold-300">${c.code}</span>
+          <span class="text-xs sm:text-sm font-extrabold text-cream-50 leading-tight">${c.title}</span>
+        </button>
+      `).join('');
+
+      document.getElementById('visual-1p-grid').innerHTML = cardMarkup('1p');
+      document.getElementById('visual-p1-cards').innerHTML = cardMarkup('p1');
+      document.getElementById('visual-p2-cards').innerHTML = cardMarkup('p2');
+    }
+
+    function checkVisualChoice(who, chosenId) {
+      if (!visualTarget) return;
+      const fb = document.getElementById('visual-feedback');
+      const isCorrect = chosenId === visualTarget.id;
+
+      if (isCorrect) {
+        if (who === '1p') {
+          visualScoreP1 += 15;
+          fb.textContent = `Tepat! Itu adalah tanda ${visualTarget.code} — ${visualTarget.title} (+15).`;
+        } else if (who === 'p1') {
+          visualScoreP1 += 15;
+          fb.textContent = `Pemain 1 (Kiri) benar menebak ${visualTarget.title}! (+15)`;
+        } else {
+          visualScoreP2 += 15;
+          fb.textContent = `Pemain 2 (Kanan) benar menebak ${visualTarget.title}! (+15)`;
+        }
+        document.getElementById('visual-s1').textContent = `P1: ${visualScoreP1}`;
+        document.getElementById('visual-s2').textContent = `P2: ${visualScoreP2}`;
+        setTimeout(nextVisualRound, 900);
+      } else {
+        fb.textContent = `Belum tepat! Perhatikan kembali petunjuk peristiwa di atas.`;
+      }
+    }
+
+    // --- (c) Susun Puzzle Urutan ---
+    function initPuzzleBoard() {
+      const shuffled1 = [...CHRONOLOGY_ITEMS].sort(() => Math.random() - 0.5);
+      const shuffled2 = [...CHRONOLOGY_ITEMS].sort(() => Math.random() - 0.5);
+      puzzleList1P = shuffled1;
+      puzzleListP1 = shuffled1.map((x) => ({ ...x }));
+      puzzleListP2 = shuffled2;
+
+      document.getElementById('puzzle-1p-msg').textContent = '';
+      document.getElementById('puzzle-p1-msg').textContent = '';
+      document.getElementById('puzzle-p2-msg').textContent = '';
+
+      renderPuzzleColumn('1p', puzzleList1P);
+      renderPuzzleColumn('p1', puzzleListP1);
+      renderPuzzleColumn('p2', puzzleListP2);
+    }
+
+    function renderPuzzleColumn(target, arr) {
+      const containerId = target === '1p' ? 'puzzle-1p-list' : (target === 'p1' ? 'puzzle-p1-list' : 'puzzle-p2-list');
+      const el = document.getElementById(containerId);
+      el.innerHTML = arr.map((item, idx) => `
+        <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-navy-800 border border-gold-400/30">
+          <div class="flex items-center gap-2.5 text-xs sm:text-sm font-bold text-cream-50">
+            <span class="w-6 h-6 rounded-lg bg-navy-950 text-gold-300 font-black text-xs flex items-center justify-center shrink-0">
+              ${idx + 1}
+            </span>
+            <span>${item.label}</span>
+          </div>
+          <div class="flex items-center gap-1 shrink-0">
+            <button
+              type="button"
+              onclick="movePuzzleItem('${target}', ${idx}, -1)"
+              class="w-9 h-9 rounded-lg bg-navy-950 hover:bg-navy-700 text-gold-300 border border-gold-400/25 flex items-center justify-center cursor-pointer"
+              title="Naikkan"
+            >
+              <i class="fa-solid fa-chevron-up"></i>
+            </button>
+            <button
+              type="button"
+              onclick="movePuzzleItem('${target}', ${idx}, 1)"
+              class="w-9 h-9 rounded-lg bg-navy-950 hover:bg-navy-700 text-gold-300 border border-gold-400/25 flex items-center justify-center cursor-pointer"
+              title="Turunkan"
+            >
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function movePuzzleItem(target, idx, delta) {
+      const arr = target === '1p' ? puzzleList1P : (target === 'p1' ? puzzleListP1 : puzzleListP2);
+      const nextIdx = idx + delta;
+      if (nextIdx < 0 || nextIdx >= arr.length) return;
+      const temp = arr[idx];
+      arr[idx] = arr[nextIdx];
+      arr[nextIdx] = temp;
+      renderPuzzleColumn(target, arr);
+    }
+
+    function checkPuzzleOrder(target) {
+      const arr = target === '1p' ? puzzleList1P : (target === 'p1' ? puzzleListP1 : puzzleListP2);
+      let correctCount = 0;
+      arr.forEach((item, idx) => {
+        if (item.step === idx + 1) correctCount += 1;
+      });
+
+      const isPerfect = correctCount === CHRONOLOGY_ITEMS.length;
+      const pts = Math.round((correctCount / CHRONOLOGY_ITEMS.length) * 50);
+
+      if (target === '1p') {
+        document.getElementById('puzzle-1p-msg').textContent = isPerfect
+          ? `Sempurna! Semua ${correctCount} urutan puzzle tepat dalam ${puzzleSeconds} detik.`
+          : `Posisi tepat: ${correctCount} dari ${CHRONOLOGY_ITEMS.length} potongan. Sesuaikan urutan lalu cek kembali.`;
+      } else if (target === 'p1') {
+        puzzleScoreP1 = pts;
+        document.getElementById('puzzle-p1-score').textContent = `${puzzleScoreP1} Poin`;
+        document.getElementById('puzzle-p1-msg').textContent = `Tepat ${correctCount}/${CHRONOLOGY_ITEMS.length} posisi (+${pts} poin).`;
+      } else {
+        puzzleScoreP2 = pts;
+        document.getElementById('puzzle-p2-score').textContent = `${puzzleScoreP2} Poin`;
+        document.getElementById('puzzle-p2-msg').textContent = `Tepat ${correctCount}/${CHRONOLOGY_ITEMS.length} posisi (+${pts} poin).`;
+      }
+    }
+
+    function startPuzzleTimer() {
+      clearInterval(puzzleTimerId);
+      puzzleSeconds = 0;
+      const secEl = document.getElementById('puzzle-sec');
+      if (secEl) secEl.textContent = '0';
+      puzzleTimerId = setInterval(() => {
+        puzzleSeconds += 1;
+        const el = document.getElementById('puzzle-sec');
+        if (el) el.textContent = String(puzzleSeconds);
+      }, 1000);
+    }
+
+    // =========================================================================
+    // SOAL LATIHAN (10 PG + 5 ISIAN SINGKAT)
+    // =========================================================================
+    function renderQuizQuestions() {
+      const pgBox = document.getElementById('pg-container');
+      pgBox.innerHTML = PG_QUESTIONS.map((item, qIdx) => `
+        <div class="bg-navy-950/85 border border-gold-400/30 rounded-2xl p-4 sm:p-5 space-y-3">
+          <p class="text-xs sm:text-sm md:text-base font-extrabold text-cream-50">
+            ${qIdx + 1}. ${item.q}
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            ${item.opts.map((opt, oIdx) => {
+              const letter = ['A', 'B', 'C', 'D'][oIdx];
+              return `
+                <label class="touch-btn flex items-center gap-3 p-3 rounded-xl bg-navy-900 hover:bg-navy-800 border border-gold-400/20 cursor-pointer text-xs sm:text-sm text-cream-100">
+                  <input type="radio" name="pg_${qIdx}" value="${oIdx}" class="w-4 h-4 accent-amber-400 shrink-0" />
+                  <span><strong class="text-gold-300 mr-1">${letter}.</strong> ${opt}</span>
+                </label>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `).join('');
+
+      const isianBox = document.getElementById('isian-container');
+      isianBox.innerHTML = ISIAN_QUESTIONS.map((item, iIdx) => `
+        <div class="bg-navy-950/85 border border-gold-400/30 rounded-2xl p-4 sm:p-5 space-y-2.5">
+          <label for="isian_${iIdx}" class="block text-xs sm:text-sm md:text-base font-extrabold text-cream-50">
+            ${iIdx + 1}. ${item.q}
+          </label>
+          <input
+            id="isian_${iIdx}"
+            type="text"
+            placeholder="Ketik jawaban singkat Anda..."
+            class="touch-btn w-full px-4 py-2.5 rounded-xl bg-navy-900 border border-gold-400/35 focus:border-gold-300 focus:outline-none text-xs sm:text-sm font-semibold text-cream-50"
+          />
+        </div>
+      `).join('');
+    }
+
+    function submitLatihan(e) {
+      e.preventDefault();
+      let pgCorrect = 0;
+      let isianCorrect = 0;
+      const reviewItems = [];
+
+      PG_QUESTIONS.forEach((item, idx) => {
+        const chosen = document.querySelector(`input[name="pg_${idx}"]:checked`);
+        const chosenIdx = chosen ? Number(chosen.value) : -1;
+        const ok = chosenIdx === item.ans;
+        if (ok) pgCorrect += 1;
+
+        const chosenLabel = chosenIdx >= 0 ? `${['A', 'B', 'C', 'D'][chosenIdx]}. ${item.opts[chosenIdx]}` : 'Tidak dijawab';
+        const rightLabel = `${['A', 'B', 'C', 'D'][item.ans]}. ${item.opts[item.ans]}`;
+
+        reviewItems.push(`
+          <div class="p-3.5 rounded-xl border ${ok ? 'bg-emerald-950/50 border-emerald-400/40' : 'bg-red-950/50 border-red-400/40'} space-y-1">
+            <div class="font-extrabold text-cream-50">
+              PG #${idx + 1}: ${ok ? '<span class="text-emerald-300">Benar</span>' : '<span class="text-red-300">Perlu Diperbaiki</span>'}
+            </div>
+            <div class="text-xs text-cream-200">Jawaban Anda: <strong>${chosenLabel}</strong> | Kunci: <strong class="text-gold-300">${rightLabel}</strong></div>
+            <p class="text-xs text-cream-200/85">${item.exp}</p>
+          </div>
+        `);
+      });
+
+      ISIAN_QUESTIONS.forEach((item, idx) => {
+        const rawVal = (document.getElementById(`isian_${idx}`).value || '').trim().toLowerCase();
+        const ok = rawVal.length > 0 && item.keywords.some((kw) => rawVal.includes(kw));
+        if (ok) isianCorrect += 1;
+
+        reviewItems.push(`
+          <div class="p-3.5 rounded-xl border ${ok ? 'bg-emerald-950/50 border-emerald-400/40' : 'bg-red-950/50 border-red-400/40'} space-y-1">
+            <div class="font-extrabold text-cream-50">
+              Isian #${idx + 1}: ${ok ? '<span class="text-emerald-300">Benar</span>' : '<span class="text-red-300">Perlu Diperbaiki</span>'}
+            </div>
+            <div class="text-xs text-cream-200">Jawaban Anda: <strong>${rawVal || 'Kosong'}</strong> | Jawaban Acuan: <strong class="text-gold-300">${item.answerDisplay}</strong></div>
+            <p class="text-xs text-cream-200/85">${item.exp}</p>
+          </div>
+        `);
+      });
+
+      const pgPoints = pgCorrect * 7;     // Max 70
+      const isianPoints = isianCorrect * 6; // Max 30
+      const finalScore = Math.min(100, pgPoints + isianPoints);
+
+      document.getElementById('quiz-score-summary').classList.remove('hidden');
+      document.getElementById('quiz-final-score').textContent = `${finalScore} / 100`;
+      document.getElementById('quiz-breakdown').textContent = `PG: ${pgCorrect}/10 (${pgPoints} pts) • Isian: ${isianCorrect}/5 (${isianPoints} pts)`;
+
+      const reviewPanel = document.getElementById('quiz-review-panel');
+      document.getElementById('quiz-review-list').innerHTML = reviewItems.join('');
+      reviewPanel.classList.remove('hidden');
+      reviewPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function resetLatihanForm() {
+      document.getElementById('form-latihan').reset();
+      document.getElementById('quiz-score-summary').classList.add('hidden');
+      document.getElementById('quiz-review-panel').classList.add('hidden');
+    }
+
+    // =========================================================================
+    // REFLEKSI DIRI
+    // =========================================================================
+    function saveReflectionData(showBanner) {
+      const payload = {
+        h1: document.getElementById('chk-hikmah-1').checked,
+        h2: document.getElementById('chk-hikmah-2').checked,
+        h3: document.getElementById('chk-hikmah-3').checked,
+        text: document.getElementById('reflection-textarea').value
+      };
+      try {
+        localStorage.setItem(REFLECTION_KEY, JSON.stringify(payload));
+      } catch (_) {}
+
+      if (showBanner) {
+        const banner = document.getElementById('reflection-saved-banner');
+        banner.classList.remove('hidden');
+        setTimeout(() => banner.classList.add('hidden'), 2600);
+      }
+    }
+
+    function loadReflectionData() {
+      try {
+        const raw = localStorage.getItem(REFLECTION_KEY);
+        if (!raw) return;
+        const data = JSON.parse(raw);
+        document.getElementById('chk-hikmah-1').checked = Boolean(data.h1);
+        document.getElementById('chk-hikmah-2').checked = Boolean(data.h2);
+        document.getElementById('chk-hikmah-3').checked = Boolean(data.h3);
+        document.getElementById('reflection-textarea').value = data.text || '';
+      } catch (_) {}
+    }
+
+    // =========================================================================
+    // INISIALISASI APLIKASI
+    // =========================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      renderTimelineStrip();
+      renderSignsGrid('all');
+      renderQuizQuestions();
+      resetSpeedGame();
+      nextVisualRound();
+      initPuzzleBoard();
+      syncMiniGamePlayerLayouts();
+      loadReflectionData();
+
+      try {
+        const savedSession = localStorage.getItem(SESSION_KEY);
+        if (savedSession) {
+          studentSession = JSON.parse(savedSession);
+          applySessionUI();
+          switchTab('identitas');
+          return;
+        }
+      } catch (_) {}
+
+      goToLogin();
+    });
+  </script>
+</body>
+</html>
